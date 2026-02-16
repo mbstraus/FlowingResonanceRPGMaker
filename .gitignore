@@ -1,0 +1,19 @@
+# RPG Maker MZ - Engine & System files
+/save/
+/backups/
+/movies/
+/audio/bgm/
+/audio/bgs/
+/audio/me/
+/audio/se/
+
+# If you have custom art/music, remove the lines above 
+# and only ignore the "Default" RTP assets to save space.
+
+# System/OS files
+.DS_Store
+Thumbs.db
+
+# Cursor/VS Code files
+.vscode/
+.cursor/
